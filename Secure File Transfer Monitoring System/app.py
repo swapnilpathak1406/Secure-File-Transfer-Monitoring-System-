@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify
 from rules import detect_attack
 from rate_limiter import is_rate_limited
 from logger import log_event
-
+#this is the main file 
 app = Flask(__name__)
 
 @app.route("/", methods=["GET", "POST"])
