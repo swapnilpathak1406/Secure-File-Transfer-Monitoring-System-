@@ -3,7 +3,7 @@ from rules import detect_attack
 from rate_limiter import is_rate_limited
 from logger import log_event
 app = Flask(__name__)
-
+#main file#
 @app.route("/", methods=["GET", "POST"])
 def inspect_request():
     ip = request.remote_addr
